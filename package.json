@@ -1,5 +1,5 @@
 {
-  "name": "@lingcode/baileys",
+  "name": "@lingcode/baileys-pro",
   "version": "7.3.2",
   "description": "WhatsApp API Modification By lingcode",
   "keywords": [
@@ -26,7 +26,9 @@
     "WAProto/*",
     "engine-requirements.js"
   ],
-
+  "publishConfig": {
+  "access": "public"
+},
   "scripts": {
     "changelog:last": "conventional-changelog -p angular -r 2",
     "changelog:preview": "conventional-changelog -p angular -u",
@@ -100,6 +102,6 @@
   },
 
   "bugs": {
-    "url": "https://github.com/Itsukichann/Baileys/issues"
+    "url": "https://github.com/LingOffc/Baileys-pro/issues"
   }
 }
